@@ -483,7 +483,7 @@ export default function App() {
                   I'm a builder at the intersection of blockchain and artificial intelligence. My work focuses on creating payment systems that feel intuitive, AI models that solve real-world problems, and interfaces that make complex technology accessible to everyone.
                 </p>
                 <p style={{ color: "rgba(255,255,255,0.5)", fontSize: "1rem", lineHeight: 1.9, fontWeight: 300 }}>
-                  Currently studying Computer Science at Government Engineering College, Ajmer while shipping production-ready applications. I believe in learning by building, and every project teaches me something new about what's possible when you combine curiosity with code.
+                  Currently studying Computer Science at Government Engineering College, Ajmer while shipping production-ready applications. I believe in learning by building, and every project teaches me something new about what's possible when you combine curiosity with code. A lifelong football enthusiast, I bring the same passion, resilience, and team spirit from the pitch into every line of code I write.
                 </p>
               </div>
               <div>
