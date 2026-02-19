@@ -290,6 +290,7 @@ const contactLinks = [
   { label: "GitHub", value: "github.com/Dhruvvv109", href: "https://github.com/Dhruvvv109" },
   { label: "LinkedIn", value: "linkedin.com/in/dhruv-parihar", href: "https://www.linkedin.com/in/dhruv-parihar-176847309" },
   { label: "Email", value: "dhruvforwork10@gmail.com", href: "mailto:dhruvforwork10@gmail.com" },
+  { label: "CONTACT NO.", value: "9461092229", href: "tel:9461092229" },
 ];
 
 // ─── MAIN APP ─────────────────────────────────────────────────────────────────
@@ -433,7 +434,7 @@ export default function App() {
         <section ref={sectionRefs.hackathons} style={{ minHeight: "100vh", padding: "8rem 0" }}>
           <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 3rem" }}>
             <p style={{ color: gold, fontSize: "0.85rem", letterSpacing: "0.4em", textTransform: "uppercase", marginBottom: "0.8rem", fontWeight: 500 }}>03</p>
-            <h2 style={{ color: "#fff", fontSize: "clamp(2rem, 4vw, 3.5rem)", fontWeight: 100, letterSpacing: "0.2em", textTransform: "uppercase", margin: "0 0 5rem" }}>Hall of Wins</h2>
+            <h2 style={{ color: "#fff", fontSize: "clamp(2rem, 4vw, 3.5rem)", fontWeight: 100, letterSpacing: "0.2em", textTransform: "uppercase", margin: "0 0 5rem" }}>Win Stack</h2>
 
             {/* ARYA VERSE Block */}
             <div style={{ marginBottom: "6rem" }}>
