@@ -440,7 +440,7 @@ export default function App() {
             <div style={{ marginBottom: "6rem" }}>
               <div style={{ display: "flex", alignItems: "baseline", gap: "1.5rem", marginBottom: "2.5rem" }}>
                 <h3 style={{ color: "#fff", fontSize: "clamp(1.5rem, 3vw, 2.5rem)", fontWeight: 300, letterSpacing: "0.15em", textTransform: "uppercase", margin: 0 }}>ARYA VERSE</h3>
-                <span style={{ color: gold, fontSize: "0.8rem", letterSpacing: "0.3em", textTransform: "uppercase", fontWeight: 500 }}>Winner · 2024</span>
+                <span style={{ color: gold, fontSize: "0.8rem", letterSpacing: "0.3em", textTransform: "uppercase", fontWeight: 500 }}>Winner · 2025</span>
               </div>
               <HackathonImg src="/Portfolio/hackathons/win1.jpeg" size="large" />
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem", marginTop: "1rem" }}>
@@ -448,7 +448,7 @@ export default function App() {
                 <HackathonImg src="/Portfolio/hackathons/certificate1.jpeg" size="small" />
               </div>
               <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "1rem", lineHeight: 1.8, fontWeight: 300, maxWidth: "600px", marginTop: "1.8rem" }}>
-                Built a decentralized vault system with real-time on-chain verification. Competed against 40+ teams across Rajasthan.
+                Winner • Hack Arya Verse 2025 Secured 1st place (₹15,000 prize) in a 24-hour hackathon hosted by Arya College of Engineering & IT, Kukas, Jaipur.
               </p>
             </div>
 
