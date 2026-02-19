@@ -454,18 +454,18 @@ export default function App() {
 
             <div style={{ width: "100%", height: "1px", background: "linear-gradient(to right, #FFC200, transparent)", opacity: 0.15, marginBottom: "6rem" }} />
 
-            {/* BlockForge Block */}
+            {/* Innovate-A-Thon 3.0 Block */}
             <div style={{ marginBottom: "4rem" }}>
               <div style={{ display: "flex", alignItems: "baseline", gap: "1.5rem", marginBottom: "2.5rem" }}>
-                <h3 style={{ color: "#fff", fontSize: "clamp(1.5rem, 3vw, 2.5rem)", fontWeight: 300, letterSpacing: "0.15em", textTransform: "uppercase", margin: 0 }}>BlockForge</h3>
-                <span style={{ color: gold, fontSize: "0.8rem", letterSpacing: "0.3em", textTransform: "uppercase", fontWeight: 500 }}>1st Place · 2023</span>
+                <h3 style={{ color: "#fff", fontSize: "clamp(1.5rem, 3vw, 2.5rem)", fontWeight: 300, letterSpacing: "0.15em", textTransform: "uppercase", margin: 0 }}>Innovate-A-Thon 3.0</h3>
+                <span style={{ color: gold, fontSize: "0.8rem", letterSpacing: "0.3em", textTransform: "uppercase", fontWeight: 500 }}>2nd Runner-Up · 2025</span>
               </div>
               <HackathonImg src="/Portfolio/hackathons/win3.jpg" size="large" />
               <div style={{ display: "grid", gridTemplateColumns: "1fr", gap: "1rem", marginTop: "1rem" }}>
                 <HackathonImg src="/Portfolio/hackathons/certificate2.jpg" size="small" />
               </div>
               <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "1rem", lineHeight: 1.8, fontWeight: 300, maxWidth: "600px", marginTop: "1.8rem" }}>
-                Architected a cross-chain asset bridge with a zero-knowledge proof layer. Built and deployed in a 36-hour sprint.
+                Secured 2nd Runner-Up in East India's premier Coinbase-sponsored Web3 hackathon, hosted by Entrepreneurship Development Cell, BIT Mesra, Ranchi (29–31 August 2025). From 350+ initial participants, our team ranked #1 in Round 1 and advanced to the final 40 teams.
               </p>
             </div>
           </div>
