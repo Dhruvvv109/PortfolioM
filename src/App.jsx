@@ -162,21 +162,21 @@ function HackathonPanel({ position, image, rotation = [0, 0, 0], delay = 0 }) {
   const mesh = useRef();
   const [hovered, setHovered] = useState(false);
   const progress = useRef(0);
-  const startZ = position[2] - 12;
+  const startZ = position[2] - 15;
 
   useFrame(({ clock }) => {
     if (!mesh.current) return;
     const t = clock.getElapsedTime();
 
-    // Soft landing animation with delay
+    // Soft landing animation with delay - slower and smoother
     const elapsed = Math.max(0, t - delay);
-    progress.current = Math.min(1, elapsed * 0.6);
-    const eased = 1 - Math.pow(1 - progress.current, 3);
+    progress.current = Math.min(1, elapsed * 0.25);
+    const eased = 1 - Math.pow(1 - progress.current, 4);
 
     mesh.current.position.z = startZ + (position[2] - startZ) * eased;
     mesh.current.position.x = position[0];
-    mesh.current.position.y = position[1] + Math.sin(t * 0.6 + delay) * 0.06;
-    mesh.current.material.opacity = eased;
+    mesh.current.position.y = position[1] + Math.sin(t * 0.4 + delay) * 0.04;
+    mesh.current.material.opacity = eased * 0.95;
   });
 
   return (
@@ -262,11 +262,11 @@ function Scene({ scrollProgress, activeSection, mouse }) {
             {activeSection === "hackathons" && (
         <group>
           <ambientLight intensity={0.25} />
-          <HackathonPanel position={[-4, 1.2, -2]} image="/Portfolio/hackathons/win1.jpeg" rotation={[0, 0.3, 0]} delay={0} />
-          <HackathonPanel position={[4, 1.2, -2]} image="/Portfolio/hackathons/win2.jpeg" rotation={[0, -0.3, 0]} delay={0.4} />
-          <HackathonPanel position={[0, -1.5, -3]} image="/Portfolio/hackathons/win3.jpg" rotation={[0.1, 0, 0]} delay={0.8} />
-          <HackathonPanel position={[-4, -1.5, -4]} image="/Portfolio/hackathons/certificate1.jpeg" rotation={[0, 0.35, 0]} delay={1.2} />
-          <HackathonPanel position={[4, -1.5, -4]} image="/Portfolio/hackathons/certificate2.jpg" rotation={[0, -0.35, 0]} delay={1.6} />
+          <HackathonPanel position={[-4, 1.2, -2]} image="/Portfolio/hackathons/win1.jpeg" rotation={[0, 0.3, 0]} delay={0.5} />
+          <HackathonPanel position={[4, 1.2, -2]} image="/Portfolio/hackathons/win2.jpeg" rotation={[0, -0.3, 0]} delay={1.2} />
+          <HackathonPanel position={[0, -1.5, -3]} image="/Portfolio/hackathons/win3.jpg" rotation={[0.1, 0, 0]} delay={1.9} />
+          <HackathonPanel position={[-4, -1.5, -4]} image="/Portfolio/hackathons/certificate1.jpeg" rotation={[0, 0.35, 0]} delay={2.6} />
+          <HackathonPanel position={[4, -1.5, -4]} image="/Portfolio/hackathons/certificate2.jpg" rotation={[0, -0.35, 0]} delay={3.3} />
         </group>
       )}
       {activeSection === "about" && <><AmbientNetwork /><AboutSphere /></>}
