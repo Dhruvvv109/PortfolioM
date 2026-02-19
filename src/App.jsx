@@ -262,11 +262,11 @@ function Scene({ scrollProgress, activeSection, mouse }) {
             {activeSection === "hackathons" && (
         <group>
           <ambientLight intensity={0.25} />
-          <HackathonPanel position={[-4, 1.2, -2]} image="/Portfolio/hackathons/win1.jpeg" rotation={[0, 0.3, 0]} delay={0.5} />
-          <HackathonPanel position={[4, 1.2, -2]} image="/Portfolio/hackathons/win2.jpeg" rotation={[0, -0.3, 0]} delay={1.2} />
-          <HackathonPanel position={[0, -1.5, -3]} image="/Portfolio/hackathons/win3.jpg" rotation={[0.1, 0, 0]} delay={1.9} />
-          <HackathonPanel position={[-4, -1.5, -4]} image="/Portfolio/hackathons/certificate1.jpeg" rotation={[0, 0.35, 0]} delay={2.6} />
-          <HackathonPanel position={[4, -1.5, -4]} image="/Portfolio/hackathons/certificate2.jpg" rotation={[0, -0.35, 0]} delay={3.3} />
+          <HackathonPanel position={[-4, 1.2, -2]} image="/PortfolioM/hackathons/win1.jpeg" rotation={[0, 0.3, 0]} delay={0.5} />
+          <HackathonPanel position={[4, 1.2, -2]} image="/PortfolioM/hackathons/win2.jpeg" rotation={[0, -0.3, 0]} delay={1.2} />
+          <HackathonPanel position={[0, -1.5, -3]} image="/PortfolioM/hackathons/win3.jpg" rotation={[0.1, 0, 0]} delay={1.9} />
+          <HackathonPanel position={[-4, -1.5, -4]} image="/PortfolioM/hackathons/certificate1.jpeg" rotation={[0, 0.35, 0]} delay={2.6} />
+          <HackathonPanel position={[4, -1.5, -4]} image="/PortfolioM/hackathons/certificate2.jpg" rotation={[0, -0.35, 0]} delay={3.3} />
         </group>
       )}
       {activeSection === "about" && <><AmbientNetwork /><AboutSphere /></>}
@@ -442,10 +442,10 @@ export default function App() {
                 <h3 style={{ color: "#fff", fontSize: "clamp(1.5rem, 3vw, 2.5rem)", fontWeight: 300, letterSpacing: "0.15em", textTransform: "uppercase", margin: 0 }}>ARYA VERSE</h3>
                 <span style={{ color: gold, fontSize: "0.8rem", letterSpacing: "0.3em", textTransform: "uppercase", fontWeight: 500 }}>Winner · 2025</span>
               </div>
-              <HackathonImg src="/Portfolio/hackathons/win1.jpeg" size="large" />
+              <HackathonImg src="/PortfolioM/hackathons/win1.jpeg" size="large" />
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem", marginTop: "1rem" }}>
-                <HackathonImg src="/Portfolio/hackathons/win2.jpeg" size="small" />
-                <HackathonImg src="/Portfolio/hackathons/certificate1.jpeg" size="small" />
+                <HackathonImg src="/PortfolioM/hackathons/win2.jpeg" size="small" />
+                <HackathonImg src="/PortfolioM/hackathons/certificate1.jpeg" size="small" />
               </div>
               <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "1rem", lineHeight: 1.8, fontWeight: 300, maxWidth: "600px", marginTop: "1.8rem" }}>
                 Winner • Hack Arya Verse 2025 Secured 1st place (₹15,000 prize) in a 24-hour hackathon hosted by Arya College of Engineering & IT, Kukas, Jaipur.
@@ -460,9 +460,9 @@ export default function App() {
                 <h3 style={{ color: "#fff", fontSize: "clamp(1.5rem, 3vw, 2.5rem)", fontWeight: 300, letterSpacing: "0.15em", textTransform: "uppercase", margin: 0 }}>Innovate-A-Thon 3.0</h3>
                 <span style={{ color: gold, fontSize: "0.8rem", letterSpacing: "0.3em", textTransform: "uppercase", fontWeight: 500 }}>2nd Runner-Up · 2025</span>
               </div>
-              <HackathonImg src="/Portfolio/hackathons/win3.jpg" size="large" />
+              <HackathonImg src="/PortfolioM/hackathons/win3.jpg" size="large" />
               <div style={{ display: "grid", gridTemplateColumns: "1fr", gap: "1rem", marginTop: "1rem" }}>
-                <HackathonImg src="/Portfolio/hackathons/certificate2.jpg" size="small" />
+                <HackathonImg src="/PortfolioM/hackathons/certificate2.jpg" size="small" />
               </div>
               <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "1rem", lineHeight: 1.8, fontWeight: 300, maxWidth: "600px", marginTop: "1.8rem" }}>
                 Secured 2nd Runner-Up in East India's premier Coinbase-sponsored Web3 hackathon, hosted by Entrepreneurship Development Cell, BIT Mesra, Ranchi (29–31 August 2025). From 350+ initial participants, our team ranked #1 in Round 1 and advanced to the final 40 teams.
@@ -514,7 +514,7 @@ export default function App() {
           opacity: activeSection === "contact" ? 0.45 : 0,
           transition: "opacity 1.4s ease",
         }}>
-          <img src="/Portfolio/dhruv.jpeg" alt="" style={{
+          <img src="/PortfolioM/dhruv.jpeg" alt="" style={{
             width: "100%", height: "100%",
             objectFit: "cover",
             objectPosition: "top center",
