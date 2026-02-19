@@ -262,11 +262,11 @@ function Scene({ scrollProgress, activeSection, mouse }) {
             {activeSection === "hackathons" && (
         <group>
           <ambientLight intensity={0.25} />
-          <HackathonPanel position={[-4, 1.2, -2]} image="/hackathons/win1.jpeg" rotation={[0, 0.3, 0]} delay={0} />
-          <HackathonPanel position={[4, 1.2, -2]} image="/hackathons/win2.jpeg" rotation={[0, -0.3, 0]} delay={0.4} />
-          <HackathonPanel position={[0, -1.5, -3]} image="/hackathons/win3.jpg" rotation={[0.1, 0, 0]} delay={0.8} />
-          <HackathonPanel position={[-4, -1.5, -4]} image="/hackathons/certificate1.jpeg" rotation={[0, 0.35, 0]} delay={1.2} />
-          <HackathonPanel position={[4, -1.5, -4]} image="/hackathons/certificate2.jpg" rotation={[0, -0.35, 0]} delay={1.6} />
+          <HackathonPanel position={[-4, 1.2, -2]} image="./hackathons/win1.jpeg" rotation={[0, 0.3, 0]} delay={0} />
+          <HackathonPanel position={[4, 1.2, -2]} image="./hackathons/win2.jpeg" rotation={[0, -0.3, 0]} delay={0.4} />
+          <HackathonPanel position={[0, -1.5, -3]} image="./hackathons/win3.jpg" rotation={[0.1, 0, 0]} delay={0.8} />
+          <HackathonPanel position={[-4, -1.5, -4]} image="./hackathons/certificate1.jpeg" rotation={[0, 0.35, 0]} delay={1.2} />
+          <HackathonPanel position={[4, -1.5, -4]} image="./hackathons/certificate2.jpg" rotation={[0, -0.35, 0]} delay={1.6} />
         </group>
       )}
       {activeSection === "about" && <><AmbientNetwork /><AboutSphere /></>}
@@ -441,10 +441,10 @@ export default function App() {
                 <h3 style={{ color: "#fff", fontSize: "clamp(1.5rem, 3vw, 2.5rem)", fontWeight: 300, letterSpacing: "0.15em", textTransform: "uppercase", margin: 0 }}>ARYA VERSE</h3>
                 <span style={{ color: gold, fontSize: "0.8rem", letterSpacing: "0.3em", textTransform: "uppercase", fontWeight: 500 }}>Winner · 2024</span>
               </div>
-              <HackathonImg src="/hackathons/win1.jpeg" size="large" />
+              <HackathonImg src="./hackathons/win1.jpeg" size="large" />
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem", marginTop: "1rem" }}>
-                <HackathonImg src="/hackathons/win2.jpeg" size="small" />
-                <HackathonImg src="/hackathons/certificate1.jpeg" size="small" />
+                <HackathonImg src="./hackathons/win2.jpeg" size="small" />
+                <HackathonImg src="./hackathons/certificate1.jpeg" size="small" />
               </div>
               <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "1rem", lineHeight: 1.8, fontWeight: 300, maxWidth: "600px", marginTop: "1.8rem" }}>
                 Built a decentralized vault system with real-time on-chain verification. Competed against 40+ teams across Rajasthan.
@@ -459,9 +459,9 @@ export default function App() {
                 <h3 style={{ color: "#fff", fontSize: "clamp(1.5rem, 3vw, 2.5rem)", fontWeight: 300, letterSpacing: "0.15em", textTransform: "uppercase", margin: 0 }}>BlockForge</h3>
                 <span style={{ color: gold, fontSize: "0.8rem", letterSpacing: "0.3em", textTransform: "uppercase", fontWeight: 500 }}>1st Place · 2023</span>
               </div>
-              <HackathonImg src="/hackathons/win3.jpg" size="large" />
+              <HackathonImg src="./hackathons/win3.jpg" size="large" />
               <div style={{ display: "grid", gridTemplateColumns: "1fr", gap: "1rem", marginTop: "1rem" }}>
-                <HackathonImg src="/hackathons/certificate2.jpg" size="small" />
+                <HackathonImg src="./hackathons/certificate2.jpg" size="small" />
               </div>
               <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "1rem", lineHeight: 1.8, fontWeight: 300, maxWidth: "600px", marginTop: "1.8rem" }}>
                 Architected a cross-chain asset bridge with a zero-knowledge proof layer. Built and deployed in a 36-hour sprint.
@@ -513,7 +513,7 @@ export default function App() {
           opacity: activeSection === "contact" ? 0.45 : 0,
           transition: "opacity 1.4s ease",
         }}>
-          <img src="/dhruv.jpeg" alt="" style={{
+          <img src="./dhruv.jpeg" alt="" style={{
             width: "100%", height: "100%",
             objectFit: "cover",
             objectPosition: "top center",
